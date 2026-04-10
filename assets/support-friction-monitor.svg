@@ -1,0 +1,15 @@
+<svg width="360" height="225" viewBox="0 0 360 225" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="360" height="225" rx="20" fill="#1E1E24"/>
+  <rect x="18" y="18" width="324" height="189" rx="16" fill="#26262D" stroke="#353540"/>
+  <rect x="34" y="34" width="116" height="14" rx="7" fill="#F43F5E" fill-opacity="0.2"/>
+  <text x="34" y="66" fill="#EEEEF0" font-family="Arial, sans-serif" font-size="20" font-weight="700">Support Friction Monitor</text>
+  <text x="34" y="88" fill="#8A8B9E" font-family="Arial, sans-serif" font-size="11">Replay markers combined with ticket volume</text>
+  <rect x="34" y="110" width="292" height="78" rx="12" fill="#2E2E36"/>
+  <path d="M48 168C65 150 81 132 96 126C112 119 126 134 144 140C162 147 178 133 194 126C212 118 227 122 244 138C262 154 278 159 294 152C306 147 314 136 322 124" stroke="#F43F5E" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="96" cy="126" r="6" fill="#FF6B6B"/>
+  <circle cx="194" cy="126" r="6" fill="#F59E0B"/>
+  <circle cx="244" cy="138" r="6" fill="#22C55E"/>
+  <text x="48" y="202" fill="#8A8B9E" font-family="Arial, sans-serif" font-size="10">Rage clicks</text>
+  <text x="146" y="202" fill="#8A8B9E" font-family="Arial, sans-serif" font-size="10">Payment errors</text>
+  <text x="252" y="202" fill="#8A8B9E" font-family="Arial, sans-serif" font-size="10">Resolved flows</text>
+</svg>

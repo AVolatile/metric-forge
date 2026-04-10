@@ -1,0 +1,24 @@
+<svg width="360" height="225" viewBox="0 0 360 225" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="360" height="225" rx="20" fill="#1E1E24"/>
+  <rect x="18" y="18" width="324" height="189" rx="16" fill="#26262D" stroke="#353540"/>
+  <rect x="34" y="34" width="124" height="14" rx="7" fill="#FF6B6B" fill-opacity="0.18"/>
+  <text x="34" y="66" fill="#EEEEF0" font-family="Arial, sans-serif" font-size="20" font-weight="700">Executive Revenue Pulse</text>
+  <text x="34" y="88" fill="#8A8B9E" font-family="Arial, sans-serif" font-size="11">Net new MRR, expansion, churn risk</text>
+  <rect x="34" y="108" width="86" height="52" rx="12" fill="#2E2E36"/>
+  <rect x="136" y="108" width="86" height="52" rx="12" fill="#2E2E36"/>
+  <rect x="238" y="108" width="86" height="52" rx="12" fill="#2E2E36"/>
+  <text x="46" y="128" fill="#8A8B9E" font-family="Arial, sans-serif" font-size="10">Net New MRR</text>
+  <text x="46" y="147" fill="#EEEEF0" font-family="Arial, sans-serif" font-size="18" font-weight="700">$186K</text>
+  <text x="148" y="128" fill="#8A8B9E" font-family="Arial, sans-serif" font-size="10">Expansion</text>
+  <text x="148" y="147" fill="#EEEEF0" font-family="Arial, sans-serif" font-size="18" font-weight="700">$42.7K</text>
+  <text x="250" y="128" fill="#8A8B9E" font-family="Arial, sans-serif" font-size="10">Churn Risk</text>
+  <text x="250" y="147" fill="#EEEEF0" font-family="Arial, sans-serif" font-size="18" font-weight="700">3.1%</text>
+  <path d="M36 185C68 178 88 169 112 156C136 143 164 149 186 136C210 122 236 128 260 114C284 100 308 105 324 92" stroke="#FF6B6B" stroke-width="3" stroke-linecap="round"/>
+  <path d="M36 185C68 178 88 169 112 156C136 143 164 149 186 136C210 122 236 128 260 114C284 100 308 105 324 92V192H36V185Z" fill="url(#g)" fill-opacity="0.4"/>
+  <defs>
+    <linearGradient id="g" x1="180" y1="92" x2="180" y2="192" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF6B6B" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#FF6B6B" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+</svg>
